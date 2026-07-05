@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6e0027_000.yaml, hash: 'sha256:7494e2fd9d9ef94ba0a2d84e87711e440864e18375f489a33181262ab8378983'}
-  - {seq: 1, filename: KR6e0027_001.yaml, hash: 'sha256:6f619ed4c84baaf3091994509c7a4995ed304ac06eb8532ecb6d0c22bbfc853b'}
+  - {seq: 1, filename: KR6e0027_001.yaml, hash: 'sha256:936448e7ce5a2f822b87c94fa88d6d03d15b1409da6b6ca5317f918ba6e5c49c'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6e0027_001.markers.yaml, hash: 'sha256:f7c3143bd12db41843325d2e8477a010b5c420838680ff17857669c61f1ebdd1'}
+  - {seq: 0, role: markers, filename: assets/KR6e0027_000.markers.yaml, hash: 'sha256:6bba18a16c4c80611d3aa88d1c5e2d832c7533e578cba1e1ed5d8e29670f9918'}
+  - {seq: 1, role: markers, filename: assets/KR6e0027_001.markers.yaml, hash: 'sha256:2d40d4a4ff3d3a25893b704e577704bd6b2768af321f3598a5a5af60fe3969d6'}
 table_of_contents:
 - ref:
     seq: 1
@@ -46,7 +47,4 @@ table_of_contents:
   label: 5 花嚴藏世界品
   type: mulu
   level: 1
-hash: sha256:aa3856c66a0d982a28cdddbba71e56f5d754a38357bc24069c452909622e4475
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:3169396fc976f9aa8958a9039c275bef4c20ab4a41a65c625c28b5851b07cfe0
